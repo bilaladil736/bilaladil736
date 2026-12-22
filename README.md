@@ -1,71 +1,71 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img src="assets/hero-light.svg" alt="Bilal Adil, Cybersecurity Intern at Inara Technologies and aspiring SOC Analyst in Abbottabad, Pakistan. I detect the traffic, triage the alert, and document the evidence." width="1200" height="420">
+</picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:161B22&height=200&section=header&text=Bilal%20Adil&fontSize=44&fontColor=58A6FF&desc=Cybersecurity%20Intern%20%40%20Inara%20Technologies%20%7C%20Aspiring%20SOC%20Analyst&descSize=15&descAlignY=62&fontAlignY=40&animation=fadeIn" width="100%" alt="Bilal Adil — Cybersecurity Intern at Inara Technologies, Aspiring SOC Analyst" />
+[LinkedIn](https://www.linkedin.com/in/bilaladil736) &nbsp; [bilaladil7360@gmail.com](mailto:bilaladil7360@gmail.com) &nbsp; [Experience](#experience) &nbsp; [Projects](#projects) &nbsp; [Toolbox](#toolbox) &nbsp; [Education](#education)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-bilaladil736-161B22?style=flat-square&labelColor=161B22&color=161B22&logo=linkedin&logoColor=E6EDF3)](https://www.linkedin.com/in/bilaladil736)
-[![GitHub](https://img.shields.io/badge/GitHub-bilaladil736-161B22?style=flat-square&labelColor=161B22&color=161B22&logo=github&logoColor=E6EDF3)](https://github.com/bilaladil736)
-[![Email](https://img.shields.io/badge/Email-bilaladil7360%40gmail.com-161B22?style=flat-square&labelColor=161B22&color=161B22&logo=gmail&logoColor=E6EDF3)](mailto:bilaladil7360@gmail.com)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/marquee-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/marquee-light.svg"><img src="assets/marquee-light.svg" alt="Scrolling index of work: NDR lab, AI alert triage, SOC incident report and malware triage" width="1200" height="64"></picture>
 
-Abbottabad, Pakistan · Computer Science, Abbottabad University of Science and Technology
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ticker-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ticker-light.svg"><img src="assets/ticker-light.svg" alt="Measured results: 30 auth-failure alerts triaged, Level 5+ AI triage gate, 64 of 67 VirusTotal detections, 5-step incident reports" width="1200" height="160"></picture>
 
-</div>
+## Experience
 
-> Cybersecurity Intern at Inara Technologies and Computer Science graduate, building toward SOC Analyst roles through hands-on detection engineering.
-> I build layered monitoring systems — packet capture to SIEM — and secure them with evidence-based triage, MITRE ATT&CK mapping, and human-in-the-loop automation.
-> Currently exploring network detection and response, AI-assisted alert triage, and the platforms that unify them: Security Onion and FortiNDR.
+**Cybersecurity Intern — Inara Technologies** · 2026 – Present
 
-## Capabilities & Focus
+Building SOC detection and automation workflows with Wazuh: network detection labs, AI-assisted alert triage with human-in-the-loop controls, and incident reporting mapped to MITRE ATT&CK. Computer Science graduate of Abbottabad University of Science and Technology (AUST).
 
-| What I Build | How I Engineer It |
-| :--- | :--- |
-| Detection pipelines across network and endpoint telemetry | Layered architecture, evidence first, ATT&CK mapping on every finding |
-| SOC automation that removes alert fatigue, not analyst judgment | Severity gates, read-only AI, human-in-the-loop, fallback paths by design |
-| Hands-on labs that expose how platforms work underneath | Build each layer separately before adopting Security Onion or FortiNDR |
-| Incident reports written for decision-makers, not just technicians | Timeline, severity, root cause, remediation, and verification in every report |
+## Projects
 
-## Featured Architecture
+<table>
+<tr>
+<td width="63%" valign="top"><a href="https://github.com/bilaladil736/ndr-lab-wazuh-suricata"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ndr-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ndr-light.svg"><img src="assets/ndr-light.svg" alt="NDR Lab: tcpdump, Zeek, Suricata, Arkime and Wazuh in one packet-to-alert workflow" width="760" height="380"></picture></a></td>
+<td width="37%" valign="top">
 
-| Project | Architecture / Stack | Impact |
-| :--- | :--- | :--- |
-| [NDR Lab — Wazuh + Suricata](https://github.com/bilaladil736/ndr-lab-wazuh-suricata) | tcpdump → Zeek → Suricata → Arkime → Wazuh | Full packet-to-alert workflow validated with controlled DNS traffic |
-| [AI-Powered Wazuh Alert Triage](https://github.com/bilaladil736/ai-wazuh-alert-triage-pipeline) | Wazuh · Python · n8n · Groq AI · Google Sheets | Level 5+ alerts converted to 5-step incident reports, delivered by email |
-| [SOC Incident Report — Wazuh Lab](https://github.com/bilaladil736/soc-incident-report) | Wazuh Manager / Indexer / Dashboard · Kali Linux · VMware | 30 auth-failure alerts triaged and mapped to MITRE ATT&CK T1110.001 |
-| [Malware Analysis Report — EICAR](https://github.com/bilaladil736/Malware-Analysis-Report) | VirusTotal · sandbox analysis · IOC extraction · ATT&CK | Complete sample triage; sandbox noise correctly excluded from IOCs |
+Built a **Network Detection & Response lab layer by layer** — tcpdump for raw packets, Zeek for behaviour logs, Suricata for rule-based detection, Arkime for session investigation, Wazuh for centralised alerts.
 
-## Core Stack
+Tested with controlled DNS traffic, following activity from packet to central alert. The point was understanding what happens underneath platforms like Security Onion and FortiNDR before adopting them.
 
-<div align="center">
+[Repository](https://github.com/bilaladil736/ndr-lab-wazuh-suricata)
 
-![Wazuh](https://img.shields.io/badge/Wazuh-161B22?style=flat-square&labelColor=161B22&color=161B22)
-![Suricata](https://img.shields.io/badge/Suricata-161B22?style=flat-square&labelColor=161B22&color=161B22)
-![Zeek](https://img.shields.io/badge/Zeek-161B22?style=flat-square&labelColor=161B22&color=161B22)
-![Arkime](https://img.shields.io/badge/Arkime-161B22?style=flat-square&labelColor=161B22&color=161B22)
-![tcpdump](https://img.shields.io/badge/tcpdump-161B22?style=flat-square&labelColor=161B22&color=161B22)
-![n8n](https://img.shields.io/badge/n8n-161B22?style=flat-square&labelColor=161B22&color=161B22)
-![Groq AI](https://img.shields.io/badge/Groq%20AI-161B22?style=flat-square&labelColor=161B22&color=161B22)
-![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&labelColor=161B22&color=161B22)
-![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&labelColor=161B22&color=161B22)
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-161B22?style=flat-square&labelColor=161B22&color=161B22)
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-161B22?style=flat-square&labelColor=161B22&color=161B22)
-![VirusTotal](https://img.shields.io/badge/VirusTotal-161B22?style=flat-square&labelColor=161B22&color=161B22)
+</td>
+</tr>
+</table>
 
-</div>
+<a href="https://github.com/bilaladil736/ai-wazuh-alert-triage-pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ai-triage-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ai-triage-light.svg"><img src="assets/ai-triage-light.svg" alt="AI-Powered Wazuh Alert Triage Pipeline: Level 5+ alerts through Python, n8n and Groq AI to a 5-step incident report by email" width="760" height="380"></picture></a>
 
-**Detection & response** — SIEM operations, log analysis, alert triage, threat hunting, incident reporting
-**Automation** — Python integrations, n8n workflows, read-only AI analysis with human oversight
-**Systems** — Linux security and hardening, networking, VMware lab infrastructure
+Built with **Abdur Rafay** during our internship at Inara Technologies to combat alert fatigue. High-severity Wazuh alerts (**Level 5+**) are intercepted by a custom Python integration; an AI agent (Groq, orchestrated with n8n) produces a **5-step incident report** — what happened, severity, root cause, remediation, verification — emailed to the analyst and logged in Google Sheets. The AI is **read-only by design**: no execution tools, no IP blocking, human-in-the-loop, with a fallback email if the AI fails. [Repository](https://github.com/bilaladil736/ai-wazuh-alert-triage-pipeline)
 
-## Credentials & Direction
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/bilaladil736/soc-incident-report"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/soc-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/soc-light.svg"><img src="assets/soc-light.svg" alt="SOC Incident Report: 30 authentication-failure alerts across Wazuh rules 5301, 5503 and 5557, mapped to MITRE ATT&CK T1110.001" width="580" height="320"></picture></a>
 
-- **Cisco** — Introduction to Cybersecurity *(issued Jun 2026)*
-- **Now** — end-to-end SOC investigation workflows in home labs; live malware triage
-- **Next** — Security Onion and FortiNDR, on top of the NDR foundations already built
-- **Open to** — SOC Analyst / security analyst opportunities and collaboration
+Complete Wazuh SIEM lab (Manager, Indexer, Dashboard) with a Kali Linux endpoint. Simulated a local privilege-escalation attempt, triaged **30 authentication-failure alerts** across three correlated rules, and documented a true-positive verdict with severity, source and target. [Repository](https://github.com/bilaladil736/soc-incident-report)</td>
+<td width="50%" valign="top"><a href="https://github.com/bilaladil736/Malware-Analysis-Report"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/malware-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/malware-light.svg"><img src="assets/malware-light.svg" alt="Malware Analysis Report: EICAR test file with 64 of 67 VirusTotal detections, hash IOCs and sandbox cross-checks" width="580" height="320"></picture></a>
 
-<div align="center">
+Full sample-triage workflow on the EICAR test file: hash verification, VirusTotal lookup (**64/67 detections**), IOC extraction and sandbox cross-checks — including why sandbox network traffic was *not* treated as IOCs. [Repository](https://github.com/bilaladil736/Malware-Analysis-Report)</td>
+</tr>
+</table>
 
-*Evidence over assumptions — every project here shows the work, not just the conclusion.*
+## Toolbox
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:161B22,100:0D1117&height=80&section=footer" width="100%" alt="" />
+| Detect | Automate | Investigate & report |
+|---|---|---|
+| Wazuh, Suricata | Python integrations | Log analysis, alert triage |
+| Zeek, Arkime, tcpdump | n8n workflows | MITRE ATT&CK mapping |
+| Network detection & response | Groq AI, read-only agents | IOC analysis, VirusTotal |
+| Linux security, Kali Linux | Severity gates, fallback paths | Incident reporting |
+| Networking, VMware labs | Google Sheets tracking | Sandbox analysis |
 
-</div>
+## Education
+
+**BS Computer Science** — Abbottabad University of Science and Technology (AUST)
+
+**Cisco** — Introduction to Cybersecurity *(issued Jun 2026)*
+
+## Contact
+
+Open to SOC Analyst and security analyst opportunities. Abbottabad, Pakistan.
+
+[LinkedIn](https://www.linkedin.com/in/bilaladil736) &nbsp; [bilaladil7360@gmail.com](mailto:bilaladil7360@gmail.com)

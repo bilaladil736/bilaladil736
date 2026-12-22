@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img"><rect width="1200" height="64" fill="#0D1117"/><rect x="0.5" y="0.5" width="1199" height="63" fill="none" stroke="#30363D"/>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" letter-spacing="2" fill="#8B949E">
+      <g>
+        <text x="0" y="40">NDR LAB — TCPDUMP · ZEEK · SURICATA · ARKIME · WAZUH     ✦     AI ALERT TRIAGE — PYTHON · N8N · GROQ     ✦     SOC INCIDENT REPORT — MITRE T1110.001     ✦     MALWARE TRIAGE — IOCS · VIRUSTOTAL     ✦     </text>
+        <text x="1900" y="40">NDR LAB — TCPDUMP · ZEEK · SURICATA · ARKIME · WAZUH     ✦     AI ALERT TRIAGE — PYTHON · N8N · GROQ     ✦     SOC INCIDENT REPORT — MITRE T1110.001     ✦     MALWARE TRIAGE — IOCS · VIRUSTOTAL     ✦     </text>
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-1900 0" dur="38s" repeatCount="indefinite"/>
+      </g>
+    </g></svg>
