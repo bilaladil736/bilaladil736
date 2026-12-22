@@ -62,6 +62,8 @@ Full sample-triage workflow on the EICAR test file: hash verification, VirusTota
 
 **BS Computer Science** — Abbottabad University of Science and Technology (AUST)
 
+**Google** — Foundations of Cybersecurity *(issued Dec 2026)*
+
 **Cisco** — Introduction to Cybersecurity *(issued Jun 2026)*
 
 ## Contact
